@@ -1,63 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 液态玻璃页面底：冷暖渐变 + 四角彩色光晕 + 斜向高光，为玻璃提供可透的层次 -->
+<!-- 液态玻璃壁纸：高饱和、大色块、流动光斑，作为玻璃折射的「光源」。
+     iPhone 液态玻璃的美感来自背后鲜艳壁纸被实时模糊折射，所以这里要足够浓烈 -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 基底：深一点的蓝紫，让光斑有对比 -->
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="135"
-                android:centerColor="#F7F1FF"
-                android:endColor="#E4FAF3"
-                android:startColor="#E9F1FF" />
+                android:startColor="#4A3BD6"
+                android:centerColor="#7A5BE0"
+                android:endColor="#2E2A6B" />
         </shape>
     </item>
+
+    <!-- 大光斑 1：左上 暖橙粉 -->
     <item android:gravity="top|start">
         <shape android:shape="oval">
-            <size android:width="320dp" android:height="320dp" />
+            <size android:width="360dp" android:height="360dp" />
             <gradient
-                android:gradientRadius="160dp"
-                android:startColor="#B37FB2FF"
-                android:endColor="#007FB2FF"
-                android:type="radial" />
+                android:type="radial"
+                android:gradientRadius="180dp"
+                android:startColor="#E0FF8A6E"
+                android:endColor="#00FF8A6E" />
         </shape>
     </item>
+
+    <!-- 大光斑 2：右上 亮青 -->
     <item android:gravity="top|end">
         <shape android:shape="oval">
-            <size android:width="280dp" android:height="280dp" />
+            <size android:width="380dp" android:height="380dp" />
             <gradient
-                android:gradientRadius="140dp"
-                android:startColor="#99B79CFF"
-                android:endColor="#00B79CFF"
-                android:type="radial" />
+                android:type="radial"
+                android:gradientRadius="190dp"
+                android:startColor="#D03FE0D0"
+                android:endColor="#003FE0D0" />
         </shape>
     </item>
-    <item android:gravity="bottom|start">
+
+    <!-- 大光斑 3：中左 亮洋红 -->
+    <item android:gravity="center|start">
+        <shape android:shape="oval">
+            <size android:width="300dp" android:height="300dp" />
+            <gradient
+                android:type="radial"
+                android:gradientRadius="150dp"
+                android:startColor="#C8FF4FA8"
+                android:endColor="#00FF4FA8" />
+        </shape>
+    </item>
+
+    <!-- 大光斑 4：中下 天蓝 -->
+    <item android:gravity="center">
         <shape android:shape="oval">
             <size android:width="340dp" android:height="340dp" />
             <gradient
+                android:type="radial"
                 android:gradientRadius="170dp"
-                android:startColor="#8C70E8D4"
-                android:endColor="#0070E8D4"
-                android:type="radial" />
+                android:startColor="#C03B82FF"
+                android:endColor="#003B82FF" />
         </shape>
     </item>
+
+    <!-- 大光斑 5：右下 金橙 -->
     <item android:gravity="bottom|end">
         <shape android:shape="oval">
             <size android:width="320dp" android:height="320dp" />
             <gradient
+                android:type="radial"
                 android:gradientRadius="160dp"
-                android:startColor="#99F7A3D4"
-                android:endColor="#00F7A3D4"
-                android:type="radial" />
+                android:startColor="#D0FFB35C"
+                android:endColor="#00FFB35C" />
         </shape>
     </item>
-    <item android:gravity="center">
+
+    <!-- 大光斑 6：左下 青绿 -->
+    <item android:gravity="bottom|start">
         <shape android:shape="oval">
-            <size android:width="260dp" android:height="260dp" />
+            <size android:width="300dp" android:height="300dp" />
             <gradient
-                android:gradientRadius="130dp"
-                android:startColor="#40FFFFFF"
-                android:endColor="#00FFFFFF"
-                android:type="radial" />
+                android:type="radial"
+                android:gradientRadius="150dp"
+                android:startColor="#C02EE3B0"
+                android:endColor="#002EE3B0" />
         </shape>
     </item>
 </layer-list>

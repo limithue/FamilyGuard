@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS 27 悬浮玻璃导航栏：大圆角磨砂胶囊 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 主体：半透明白磨砂，顶部略亮（自然渐变，无硬高光线） -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#F2FFFFFF"
+                android:centerColor="#D9FFFFFF"
+                android:endColor="#C0FFFFFF" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <!-- 外描边：淡白边 -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="0.6dp" android:color="#59FFFFFF" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+</layer-list>

@@ -10,17 +10,17 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:padding="16dp"
+        android:paddingBottom="40dp">
 
-        <!-- 顶部欢迎卡片：主色玻璃 -->
+        <!-- 顶部欢迎卡片：主色玻璃（深蓝紫玻璃，白字清晰） -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:tag="glass"
             android:background="@drawable/bg_glass_primary"
-            android:elevation="8dp"
             android:orientation="vertical"
-            android:padding="16dp">
+            android:padding="20dp">
 
             <TextView
                 android:id="@+id/tv_home_greeting"
@@ -36,21 +36,23 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="@string/home_subtitle"
-                android:textColor="#E0E7FF"
+                android:textColor="#E6F0FF"
                 android:textSize="13sp" />
         </LinearLayout>
 
         <!-- SOS 玻璃卡片 -->
-        <LinearLayout
+        <com.limithue.familyguard.widget.GlassCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:tag="glass"
-            android:background="@drawable/bg_glass_card"
-            android:elevation="6dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
             android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
             <FrameLayout
                 android:layout_width="72dp"
@@ -110,7 +112,9 @@
                 android:textSize="12sp"
                 app:backgroundTint="@null"
                 app:cornerRadius="20dp" />
-        </LinearLayout>
+
+            </LinearLayout>
+        </com.limithue.familyguard.widget.GlassCardView>
 
         <!-- 家人状态 -->
         <TextView

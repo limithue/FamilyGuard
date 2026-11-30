@@ -1,25 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 主色液态玻璃：蓝紫通透玻璃 + 上缘高光 + 底部内阴影 -->
+<!-- 主色液态玻璃：半透明蓝紫玻璃（透出壁纸）+ 上缘高光 + 底部内阴影 -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-
-    <item
-        android:bottom="0dp"
-        android:left="0dp"
-        android:right="0dp"
-        android:top="2dp">
-        <shape android:shape="rectangle">
-            <solid android:color="#332338C9" />
-            <corners android:radius="26dp" />
-        </shape>
-    </item>
 
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="135"
-                android:centerColor="#C73050DC"
-                android:endColor="#A66D3FE0"
-                android:startColor="#E6407BFF" />
+                android:centerColor="#A62E55D8"
+                android:endColor="#804D3FE0"
+                android:startColor="#CC407BFF" />
             <corners android:radius="24dp" />
         </shape>
     </item>
@@ -32,7 +21,7 @@
             <gradient
                 android:angle="270"
                 android:endColor="#00FFFFFF"
-                android:startColor="#80FFFFFF" />
+                android:startColor="#73FFFFFF" />
             <corners
                 android:topLeftRadius="24dp"
                 android:topRightRadius="24dp" />
@@ -46,7 +35,7 @@
         <shape android:shape="rectangle">
             <gradient
                 android:angle="270"
-                android:endColor="#3D1E2A8C"
+                android:endColor="#33203A9C"
                 android:startColor="#00FFFFFF" />
             <corners
                 android:bottomLeftRadius="24dp"
@@ -58,7 +47,7 @@
         <shape android:shape="rectangle">
             <stroke
                 android:width="1dp"
-                android:color="#4DFFFFFF" />
+                android:color="#59FFFFFF" />
             <corners android:radius="24dp" />
         </shape>
     </item>

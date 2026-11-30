@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- 深色壁纸上的导航过渡：深色渐隐，避免突兀白条 -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
     <gradient
         android:angle="270"
-        android:startColor="#CCF8FAFF"
-        android:centerColor="#66F8FAFF"
-        android:endColor="#00F8FAFF" />
+        android:startColor="#4D1E1A50"
+        android:centerColor="#1A1E1A50"
+        android:endColor="#001E1A50" />
 </shape>

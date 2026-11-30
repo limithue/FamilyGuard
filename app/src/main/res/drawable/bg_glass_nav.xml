@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 导航层液态玻璃：顶部 1dp 高光 + 底部固定高光带（iOS 27）+ 底缘暗线分离 -->
+<!-- 顶部导航玻璃：深色壁纸上的半透明白玻璃（iOS 27 大标题栏），更通透不突兀 -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="270"
-                android:centerColor="#E6FFFFFF"
-                android:endColor="#D9F7FAFF"
-                android:startColor="#F5FFFFFF" />
+                android:startColor="#59FFFFFF"
+                android:centerColor="#26FFFFFF"
+                android:endColor="#00FFFFFF" />
         </shape>
     </item>
 
@@ -17,28 +17,7 @@
         android:gravity="top"
         android:height="1dp">
         <shape android:shape="rectangle">
-            <solid android:color="#E6FFFFFF" />
-        </shape>
-    </item>
-
-    <!-- iOS 27：固定在底缘的柔和高光带 -->
-    <item
-        android:gravity="bottom"
-        android:height="16dp">
-        <shape android:shape="rectangle">
-            <gradient
-                android:angle="270"
-                android:endColor="#66FFFFFF"
-                android:startColor="#00FFFFFF" />
-        </shape>
-    </item>
-
-    <!-- 底缘暗线：与内容分层 -->
-    <item
-        android:gravity="bottom"
-        android:height="1dp">
-        <shape android:shape="rectangle">
-            <solid android:color="#1A26405F" />
+            <solid android:color="#4DFFFFFF" />
         </shape>
     </item>
 </layer-list>
