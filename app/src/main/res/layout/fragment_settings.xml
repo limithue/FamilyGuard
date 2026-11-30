@@ -20,12 +20,10 @@
             android:textSize="12sp"
             android:textStyle="bold" />
 
-        <FrameLayout
+        <com.limithue.familyguard.widget.GlassCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:background="@drawable/bg_glass_card"
-            android:elevation="4dp"
             android:tag="glass">
 
             <LinearLayout
@@ -89,7 +87,7 @@
                         android:textSize="11sp" />
                 </LinearLayout>
             </LinearLayout>
-        </FrameLayout>
+        </com.limithue.familyguard.widget.GlassCardView>
 
         <!-- 隐私与权限 -->
         <TextView
@@ -102,12 +100,10 @@
             android:textSize="12sp"
             android:textStyle="bold" />
 
-        <FrameLayout
+        <com.limithue.familyguard.widget.GlassCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:background="@drawable/bg_glass_card"
-            android:elevation="4dp"
             android:tag="glass">
 
             <LinearLayout
@@ -160,7 +156,7 @@
                     android:textColor="#9AA5B1"
                     android:textSize="22sp" />
             </LinearLayout>
-        </FrameLayout>
+        </com.limithue.familyguard.widget.GlassCardView>
 
         <!-- 定位服务：iOS 风格 Switch -->
         <TextView
@@ -173,12 +169,10 @@
             android:textSize="12sp"
             android:textStyle="bold" />
 
-        <FrameLayout
+        <com.limithue.familyguard.widget.GlassCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:background="@drawable/bg_glass_card"
-            android:elevation="4dp"
             android:tag="glass">
 
             <LinearLayout
@@ -217,7 +211,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content" />
             </LinearLayout>
-        </FrameLayout>
+        </com.limithue.familyguard.widget.GlassCardView>
 
         <!-- 关于 -->
         <TextView
@@ -230,12 +224,10 @@
             android:textSize="12sp"
             android:textStyle="bold" />
 
-        <FrameLayout
+        <com.limithue.familyguard.widget.GlassCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:background="@drawable/bg_glass_card"
-            android:elevation="4dp"
             android:tag="glass">
 
             <TextView
@@ -245,6 +237,6 @@
                 android:text="@string/settings_about_desc"
                 android:textColor="@color/glass_text_secondary"
                 android:textSize="13sp" />
-        </FrameLayout>
+        </com.limithue.familyguard.widget.GlassCardView>
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>

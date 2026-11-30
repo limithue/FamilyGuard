@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<com.limithue.familyguard.widget.GlassCardView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="12dp"
-    android:tag="glass"
-    android:background="@drawable/bg_glass_card"
-    android:elevation="4dp">
+    android:tag="glass">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -59,4 +57,4 @@
             android:textColor="@color/danger"
             android:textSize="11sp" />
     </LinearLayout>
-</FrameLayout>
+</com.limithue.familyguard.widget.GlassCardView>

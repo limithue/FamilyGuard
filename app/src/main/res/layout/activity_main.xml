@@ -3,8 +3,14 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@drawable/bg_glass_page">
+    android:layout_height="match_parent">
+
+    <!-- 壁纸层：作为所有玻璃卡片的模糊源（透出被模糊的光斑） -->
+    <View
+        android:id="@+id/wallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_glass_page" />
 
     <FrameLayout
         android:id="@+id/fragment_container"
